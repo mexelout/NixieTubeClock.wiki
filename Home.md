@@ -1,2 +1,3 @@
 Welcome to the NixieTubeClock wiki!
-check 001
+
+![](https://github.com/mexelout/NixieTubeClock/blob/master/screenshot.png?raw=true)
